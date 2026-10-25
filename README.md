@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Roger 🌌</h1>
+  <h1>Hi, I'm Roger José Maria 🌌</h1>
   <p><b>Fullstack Developer (Backend Focused) | Cybersecurity & DevOps Enthusiast</b></p>
 
   <p align="center">
