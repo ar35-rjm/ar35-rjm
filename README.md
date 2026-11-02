@@ -8,9 +8,9 @@
 </div>
 
 ---
-- 🌱 I’m currently learning **java for android development**
+- 🌱 I’m currently learning **java and kotlin for android development**
 
-- 💬 Ask me about **nest, cybersec**
+- 💬 Ask me about **backend dev, cybersec**
 
 - 📫 How to reach me **rogerjosemaria783@gmail.com**
 
